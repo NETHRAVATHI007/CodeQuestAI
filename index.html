@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar" id="sidebar">
+        <h2>⚡ CodeQuest AI</h2>
+        <p class="menu-title">MAIN MENU</p>
+        <a class="active" href="#">🏠 Dashboard</a>
+        <a href="#">📘 Learning Resources</a>
+        <a href="#">🔄 Code Converter</a>
+        <a href="#">📊 Truth Table Generator</a>
+        <a href="#">🧮 Boolean Simplifier</a>
+        <a href="#">⚙️ Logic Circuit Designer</a>
+        <a href="#">🧪 Simulation & Testing</a>
+        <a href="#">🤖 AI Converter Agent</a>
+        <a href="#">📄 Reports</a>
+        <p class="menu-title">MORE</p>
+        <a href="#">ℹ️ About Project</a>
+    </aside>
+    <main class="main">
+        <header class="topbar">
+            <button id="menuToggle">☰</button>
+            <h3>Dashboard</h3>
+            <span>● Digital Logic Lab</span>
+        </header>
+        <section class="welcome">
+            <p>YOUR DIGITAL LOGIC LABORATORY</p>
+            <h1>Welcome to CodeQuest AI 👋</h1>
+            <p>Learn digital logic, convert codes, simplify Boolean expressions and design circuits with intelligent assistance.</p>
+        </section>
+        <section class="section-heading">
+            <h2>Quick Access</h2>
+            <p>Choose a tool to get started.</p>
+        </section>
+        <section class="cards">
+            <div class="card"><span>📘</span><h3>Learning Resources</h3><p>Understand digital codes and their practical applications.</p><button>Explore</button></div>
+            <div class="card"><span>🔄</span><h3>Code Converter</h3><p>Convert BCD, Gray, Binary and Excess-3 codes.</p><button>Open Converter</button></div>
+            <div class="card"><span>📊</span><h3>Truth Table Generator</h3><p>Generate input and output combinations automatically.</p><button>Generate Table</button></div>
+            <div class="card"><span>🧮</span><h3>Boolean Simplifier</h3><p>Simplify expressions using K-map and Boolean methods.</p><button>Simplify</button></div>
+            <div class="card"><span>⚙️</span><h3>Logic Circuit Designer</h3><p>Visualize digital logic gates and circuit connections.</p><button>Design Circuit</button></div>
+            <div class="card"><span>🧪</span><h3>Simulation & Testing</h3><p>Test circuit outputs and verify the results.</p><button>Start Testing</button></div>
+        </section>
+        <section class="ai-section">
+            <h2>🤖 AI Converter Agent</h2>
+            <p>Describe the code conversion you want to perform.</p>
+            <div class="input-area">
+                <input type="text" placeholder="Example: Convert BCD to Excess-3">
+                <button>Generate</button>
+            </div>
+        </section>
+        <footer>CodeQuest AI | Digital Logic Design Laboratory</footer>
+    </main>
+</div>
+<script>
+window.addEventListener("error", function(event) {
+    let panel = document.getElementById("runtimeErrorPanel");
+    if (!panel) {
+        panel = document.createElement("div");
+        panel.id = "runtimeErrorPanel";
+        panel.style.cssText = "background:#fee2e2;color:#991b1b;padding:15px;margin:15px;border:2px solid #dc2626;border-radius:8px;";
+        document.body.prepend(panel);
+    }
+    panel.innerHTML += "<p><strong>JavaScript Error:</strong> " +
+        event.message + " (Line: " + event.lineno + ")</p>";
+});
+</script>
+<script src="app.js"></script>
+</body>
+</html>
+
